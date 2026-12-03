@@ -177,6 +177,133 @@
         "nueva página nutricion-infantil-valladolid.html"
       ],
       "nota": "DataForSEO sin saldo (40200) el 7-11-2026"
+    },
+    {
+      "fecha": "2026-12-03",
+      "fuente": "search console",
+      "nota": "Rastreador semanal sin datos este mes: la tarea programada no tiene acceso al repositorio cdepadastra-cmd/aventura-pucela-web. Web en vivo no comprobable desde la nube (acceso bloqueado). IA sin medir.",
+      "periodo": "últimos 28 días (≈5-11 a 2-12-2026) frente a los 28 anteriores",
+      "resumen": {
+        "clics": 122,
+        "clics_antes": 31,
+        "impresiones": 22018,
+        "impresiones_antes": 4394,
+        "ctr": "0,55 %",
+        "posicion_media": 14.2,
+        "posicion_media_antes": 24.4
+      },
+      "consultas": {
+        "nutricionista online": {
+          "impresiones": 845,
+          "posicion": 26.5,
+          "antes": 32.98,
+          "clics": 0
+        },
+        "nutricionista valladolid": {
+          "impresiones": 540,
+          "posicion": 16.1,
+          "antes": 16.9,
+          "clics": 3
+        },
+        "frutas de temporada": {
+          "impresiones": 312,
+          "posicion": 9.6,
+          "clics": 0
+        },
+        "dieta sibo": {
+          "impresiones": 303,
+          "posicion": 20.4,
+          "clics": 0
+        },
+        "dietista online": {
+          "impresiones": 288,
+          "posicion": 14.5,
+          "antes": 19.4,
+          "clics": 0
+        },
+        "dieta personalizada valladolid": {
+          "impresiones": 228,
+          "posicion": 36.8,
+          "antes": 15.1,
+          "clics": 0
+        },
+        "verduras de temporada": {
+          "impresiones": 221,
+          "posicion": 9.4,
+          "clics": 0
+        },
+        "dietista valladolid": {
+          "impresiones": 158,
+          "posicion": 28.8,
+          "antes": 22.3,
+          "clics": 0
+        },
+        "nutricion infantil valladolid": {
+          "impresiones": 158,
+          "posicion": 41.1,
+          "antes": 19.4,
+          "clics": 0
+        },
+        "nutricionistas online": {
+          "impresiones": 153,
+          "posicion": 19.0,
+          "antes": 28.7,
+          "clics": 0
+        },
+        "nutricionista valladolid menopausia": {
+          "impresiones": 76,
+          "posicion": 34.4,
+          "antes": 21.7,
+          "clics": 0
+        },
+        "nutricionista deportivo valladolid": {
+          "impresiones": 53,
+          "posicion": 13.3,
+          "antes": 11.4,
+          "clics": 1
+        },
+        "pérdida de peso valladolid": {
+          "impresiones": 104,
+          "posicion": 24.8,
+          "antes": 69.5,
+          "clics": 0
+        }
+      },
+      "paginas_top": {
+        "/": {
+          "clics": 49,
+          "impresiones": 3006
+        },
+        "conversor-crudo-cocido.html": {
+          "clics": 14,
+          "impresiones": 4733
+        },
+        "dieta-sibo.html": {
+          "clics": 13,
+          "impresiones": 4229
+        },
+        "patologias-digestivas-valladolid.html": {
+          "clics": 13,
+          "impresiones": 176
+        },
+        "frutas-verduras-temporada.html": {
+          "clics": 8,
+          "impresiones": 2844
+        },
+        "dieta-fodmap.html": {
+          "clics": 7,
+          "impresiones": 701
+        }
+      },
+      "rastreador_semanal": null,
+      "ia": "sin medir este mes",
+      "acciones": [
+        "título y descripción de dietista-nutricionista-en-valladolid con «dieta personalizada»; nueva pregunta frecuente sobre la dieta personalizada",
+        "nutrición infantil añadida a la lista de servicios de la portada y de la página de servicios (enlaces internos)",
+        "título de nutrición infantil con «Nutrición infantil»",
+        "nueva pregunta frecuente «¿Qué no puedo comer si tengo SIBO?»",
+        "título y descripción del calendario de frutas y verduras de temporada"
+      ]
     }
   ]
 }
