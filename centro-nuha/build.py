@@ -144,8 +144,8 @@ NEGOCIO = {
     '@type': 'MedicalClinic',
     '@id': BASE + '#centro',
     'name': 'Centro Nuha',
-    'alternateName': 'NUHA – Salud Integrativa',
-    'description': 'Centro de salud en el centro de Valladolid con fisioterapia y osteopatía, acupuntura y nutrición.',
+    'alternateName': ['NUHA – Salud Integrativa', 'Centro Los Arces'],
+    'description': 'Centro de salud en el centro de Valladolid con fisioterapia y osteopatía, acupuntura, nutrición y psicología.',
     'url': BASE,
     'telephone': '+34 983 35 47 63',
     'email': EMAIL,
@@ -161,6 +161,10 @@ NEGOCIO = {
         {'@type': 'MedicalTherapy', 'name': 'Acupuntura', 'url': BASE + 'acupuntura.html'},
         {'@type': 'MedicalTherapy', 'name': 'Nutrición y dietética', 'url': BASE + 'nutricion.html'},
         {'@type': 'MedicalTherapy', 'name': 'Psicología', 'url': BASE + 'psicologia.html'}],
+    'employee': [
+        {'@type': 'Person', 'name': 'Amaya Arnaiz Carro', 'jobTitle': 'Fisioterapeuta y osteópata', 'url': BASE + 'fisioterapia.html'},
+        {'@type': 'Person', 'name': 'Adolfo Argüello Fernández', 'jobTitle': 'Médico acupuntor', 'url': BASE + 'acupuntura.html'},
+        {'@type': 'Person', 'name': 'Andrea Argüello Arbe', 'jobTitle': 'Dietista-nutricionista', 'url': BASE + 'nutricion.html'}],
     'subOrganization': {'@type': 'MedicalBusiness', 'name': 'Nutriendo Hábitos', 'url': NH},
 }
 
@@ -244,8 +248,8 @@ f_html, f_ld = faq([
     ('¿Cómo pido cita?', f'Cada profesional gestiona su agenda: fisioterapia con Amaya Arnaiz en el 606 926 228 (teléfono y WhatsApp); nutrición con Andrea Argüello en el 669 87 70 52 o con el formulario de nutriendohabitos.es; acupuntura y dudas generales en el {TEL}.'),
     ('¿Se pueden combinar tratamientos?', 'Sí. Al estar en el mismo centro, los profesionales pueden coordinarse cuando un mismo problema se beneficia de varios enfoques, por ejemplo dolor de espalda con fisioterapia y acupuntura, o digestiones pesadas con nutrición y osteopatía visceral.'),
 ])
-PAGS['index.html'] = ('Centro Nuha · Fisioterapia, acupuntura, nutrición y psicología en Valladolid',
-    'Centro de salud en el centro de Valladolid: fisioterapia y osteopatía, acupuntura con médico acupuntor, nutricionista y psicología. Calle Gregorio Fernández 4. Pide cita en el 983 35 47 63.',
+PAGS['index.html'] = ('Fisioterapia, acupuntura y nutrición en Valladolid · Centro Nuha',
+    'Fisioterapia y osteopatía, acupuntura con médico, nutrición y psicología cerca del Campo Grande, Valladolid. C/ Gregorio Fernández 4. Cita: 983 35 47 63.',
     hero('mbr-1626x1080.jpg', 'Centro Nuha · Valladolid', 'Fisioterapia, acupuntura, nutrición y psicología en el centro de Valladolid',
          'Un lugar para la salud. Profesionales sanitarios con muchos años de experiencia, en un mismo centro y a pocos minutos del Campo Grande.', small=False) +
     f'''<section class="blk"><div class="wrap">
@@ -272,6 +276,8 @@ AM_WA = 'https://wa.me/34606926228'
 f_html, f_ld = faq([
     ('¿Quién es la fisioterapeuta de Centro Nuha?', 'Amaya Arnaiz Carro, fisioterapeuta desde 2010 y osteópata. Diplomada en Fisioterapia por la Universidad de Salamanca, C.O. en Osteopatía por la Escuela de Osteopatía de Madrid y experta en Terapia Fascial.'),
     ('¿Qué diferencia hay entre fisioterapia y osteopatía?', 'La fisioterapia trata lesiones y dolor del aparato locomotor; la osteopatía añade un abordaje global (músculo-esquelético, craneal y visceral). En la consulta se combinan técnicas manuales, ejercicio y pautas personalizadas, entendiendo el cuerpo como una unidad.'),
+    ('¿Hay osteópata en Centro Nuha?', f'Sí. Amaya Arnaiz es fisioterapeuta y osteópata, con C.O. en Osteopatía por la Escuela de Osteopatía de Madrid. Pasa consulta en {DIR}, en el centro de Valladolid, y trabaja la osteopatía músculo-esquelética, craneal y visceral.'),
+    ('¿Tratáis el bruxismo y el dolor de mandíbula?', 'Sí. En la consulta se atienden el bruxismo, el dolor de mandíbula (articulación temporomandibular o ATM), las cefaleas y las secuelas de latigazo cervical.'),
     ('¿Cuánto dura una sesión?', 'La primera consulta dura alrededor de una hora (historia clínica, exploración y objetivos). Las sesiones de seguimiento, unos 50 minutos.'),
     ('¿Tratáis el dolor crónico o persistente?', 'Sí. El dolor persistente se aborda desde un enfoque biopsicosocial: terapia manual, consciencia y trabajo corporal, y explicación de los mecanismos que producen y mantienen el dolor.'),
     ('¿Hacéis fisioterapia para músicos?', 'Sí, es una de las especialidades de Amaya: prevención y tratamiento de los problemas musculoesqueléticos ligados a tocar o cantar, y de la ansiedad escénica.'),
@@ -282,8 +288,8 @@ AMAYA_LD = {'@context': 'https://schema.org', '@type': 'Person', 'name': 'Amaya 
             'telephone': '+34 606 926 228', 'email': AM_MAIL, 'worksFor': {'@id': BASE + '#centro'},
             'alumniOf': {'@type': 'CollegeOrUniversity', 'name': 'Universidad de Salamanca'},
             'knowsAbout': ['Fisioterapia', 'Osteopatía', 'Terapia fascial', 'Dolor persistente', 'Reeducación postural', 'Fisioterapia para músicos', 'Punción seca', 'Articulación temporomandibular', 'Yoga']}
-PAGS['fisioterapia.html'] = ('Fisioterapeuta y osteópata en Valladolid · Amaya Arnaiz · Centro Nuha',
-    'Fisioterapia y osteopatía en el centro de Valladolid con Amaya Arnaiz: dolor de espalda, dolor persistente, reeducación postural, ATM y bruxismo, osteopatía visceral, fisioterapia para músicos. C/ Gregorio Fernández 4.',
+PAGS['fisioterapia.html'] = ('Fisioterapeuta y osteópata en Valladolid centro · Centro Nuha',
+    'Fisioterapia y osteopatía en el centro de Valladolid con Amaya Arnaiz: espalda, dolor persistente, mandíbula (ATM), postura y músicos. Cita: 606 926 228.',
     hero('mbr-1920x1280.jpg', 'Fisioterapia · Osteopatía integrativa', 'Fisioterapia y osteopatía en Valladolid',
          'Un tratamiento integral que mira más allá del dolor. Entender y atender tu cuerpo es fundamental para recuperar tu salud.', 'Fisioterapia', botones=False) +
     f"""<section class="blk"><div class="wrap grid2">
@@ -329,11 +335,13 @@ PAGS['fisioterapia.html'] = ('Fisioterapeuta y osteópata en Valladolid · Amaya
 f_html, f_ld = faq([
     ('¿Quién realiza la acupuntura?', 'Adolfo Argüello Fernández, médico acupuntor colegiado en Valladolid (nº 474706370): licenciado en Medicina y Cirugía por la Universidad de Valladolid y diplomado en Medicina Tradicional China por la escuela Tian y la escuela de Alfredo Embid.'),
     ('¿Para qué se usa la acupuntura?', 'En la consulta los motivos más frecuentes son lumbociáticas y dolor de espalda, migrañas y cefaleas, ansiedad y estrés, y el acompañamiento en el embarazo (fertilidad, malposiciones fetales y náuseas).'),
+    ('¿La acupuntura la hace un médico?', 'Sí. En Centro Nuha la realiza un médico colegiado en Valladolid, Adolfo Argüello Fernández, que une la valoración médica con la medicina tradicional china. La acupuntura es un complemento: no dejes ni cambies un tratamiento sin consultarlo con tu médico.'),
+    ('¿Se puede combinar la acupuntura con la fisioterapia?', 'Sí. En el mismo centro hay consulta de fisioterapia y osteopatía con Amaya Arnaiz, y los profesionales pueden coordinarse, por ejemplo en el dolor de espalda.'),
     ('¿La acupuntura duele?', 'Las agujas son muy finas. Lo habitual es notar un pinchazo leve o una sensación de pesadez u hormigueo en la zona, que desaparece en poco tiempo.'),
     ('¿Cómo pido cita de acupuntura en Valladolid?', f'Llama al {TEL} o escríbenos con el formulario de contacto. Estamos en {DIR}, en el centro de Valladolid.'),
 ])
-PAGS['acupuntura.html'] = ('Acupuntura en Valladolid · Médico acupuntor Adolfo Argüello · Centro Nuha',
-    'Acupuntura en el centro de Valladolid con el médico acupuntor Adolfo Argüello Fernández: dolor de espalda y lumbociática, migrañas, ansiedad y estrés, fertilidad y embarazo. Centro Nuha, C/ Gregorio Fernández 4.',
+PAGS['acupuntura.html'] = ('Acupuntura en Valladolid con médico acupuntor · Centro Nuha',
+    'Acupuntura en el centro de Valladolid con el médico colegiado Adolfo Argüello: dolor de espalda, migrañas, ansiedad y embarazo. Pide cita en el 983 35 47 63.',
     hero('mbr-2000x1651.jpg', 'Acupuntura · Medicina tradicional china', 'Acupuntura en Valladolid con médico acupuntor',
          'La acupuntura es un componente clave de la medicina tradicional china, junto con la fitoterapia, la moxibustión y el tui-na.', 'Acupuntura') +
     f'''<section class="blk"><div class="wrap grid2">
@@ -360,7 +368,7 @@ f_html, f_ld = faq([
     ('¿Cómo reservo cita de nutrición?', f'Puedes pedirla con el formulario de nutriendohabitos.es, llamar o escribir por WhatsApp al 669 87 70 52.'),
 ])
 PAGS['nutricion.html'] = ('Nutricionista en Valladolid · Consulta de nutrición en Centro Nuha',
-    'Consulta de nutrición en Centro Nuha (Valladolid) con Andrea Argüello, dietista-nutricionista de Nutriendo Hábitos: hábitos saludables sin dietas estrictas, nutrición deportiva, oncológica y digestiva. Presencial y online.',
+    'Nutrición en Centro Nuha (Valladolid) con Andrea Argüello, dietista-nutricionista colegiada: deportiva, oncológica y digestiva. Presencial y online.',
     hero('mbr-2000x1125.jpg', 'Nutrición · Nutriendo Hábitos', 'Nutricionista en Valladolid, en Centro Nuha',
          'Aprender a incorporar de forma sencilla buenos hábitos en tu día a día. ¡Basta de dietas estrictas y de pesar alimentos!', 'Nutrición', botones=False) +
     f'''<section class="blk"><div class="wrap grid2">
@@ -380,7 +388,7 @@ PAGS['nutricion.html'] = ('Nutricionista en Valladolid · Consulta de nutrición
 <p class="note" style="margin-top:22px"><strong>Seguimiento a distancia:</strong> si no puedes acudir a la consulta o vives fuera de Valladolid, también puedes hacer la <a href="{NH}nutricionista-online.html">consulta de nutrición online</a>.</p>
 </div></section>
 <section class="blk"><div class="wrap"><div class="eyebrow">Dudas</div><h2>Preguntas sobre nutrición</h2>{f_html}</div></section>
-''', [f_ld, migas(('Inicio', ''), ('Nutrición', 'nutricion.html'))])
+''', [f_ld, {'@context': 'https://schema.org', '@type': 'Person', 'name': 'Andrea Argüello Arbe', 'jobTitle': 'Dietista-nutricionista', 'url': NH, 'telephone': '+34 669 87 70 52', 'identifier': {'@type': 'PropertyValue', 'propertyID': 'Nº de colegiada', 'value': 'CYL00060'}, 'worksFor': {'@id': BASE + '#centro'}, 'alumniOf': [{'@type': 'CollegeOrUniversity', 'name': 'Universidad de Valladolid'}, {'@type': 'CollegeOrUniversity', 'name': 'Universidad de Barcelona'}], 'knowsAbout': ['Nutrición deportiva', 'Nutrición oncológica', 'Patologías digestivas']}, migas(('Inicio', ''), ('Nutrición', 'nutricion.html'))])
 
 # ------------------------------------------------------------------ psicologia
 # Profesional aún sin confirmar: cuando lo haya, añadir nombre, titulación y n.º de colegiado/a (no inventar).
@@ -416,7 +424,7 @@ PAGS['psicologia.html'] = ('Psicología en Valladolid · Consulta de psicología
 
 # ------------------------------------------------------------------ quienes somos
 PAGS['quienes-somos.html'] = ('Quiénes somos · Profesionales de Centro Nuha, Valladolid',
-    'Conoce al equipo de Centro Nuha en Valladolid: Adolfo Argüello (médico acupuntor), Amaya Arnaiz (fisioterapeuta y osteópata) y Andrea Argüello (dietista-nutricionista). Más de 10 años cuidando la salud en el centro de la ciudad.',
+    'El equipo de Centro Nuha, Valladolid: Adolfo Argüello (médico acupuntor), Amaya Arnaiz (fisioterapeuta y osteópata) y Andrea Argüello (nutricionista).',
     hero('mbr-1626x1080.jpg', 'Quiénes somos', 'Los profesionales de Centro Nuha',
          'Muchos años nos avalan. Cada especialidad la lleva un profesional sanitario con formación específica.', 'Quiénes somos') +
     f'''<section class="blk"><div class="wrap"><div class="team">
@@ -433,7 +441,7 @@ PAGS['instalaciones.html'] = ('Instalaciones · Centro Nuha, en el centro de Val
     hero('48418577-1970798716555404-7240199208941125632-n-960x960.jpg', 'Instalaciones', 'Un centro amplio en pleno centro de Valladolid',
          f'{DIR}, a pocos minutos andando del Campo Grande.', 'Instalaciones') +
     f'''<section class="blk"><div class="wrap grid2">
-<div class="prose"><h2>Pensado para que estés a gusto</h2><p>Unas instalaciones amplias y adaptadas a todos nuestros pacientes, con salas independientes para fisioterapia, acupuntura y nutrición.</p>
+<div class="prose"><h2>Pensado para que estés a gusto</h2><p>Unas instalaciones amplias y adaptadas a todos nuestros pacientes, con salas independientes para <a href="fisioterapia.html">fisioterapia y osteopatía</a>, <a href="acupuntura.html">acupuntura</a> y <a href="nutricion.html">nutrición</a>.</p>
 <p><strong>Dirección:</strong> {DIR}, {CP} Valladolid.<br><a href="{MAPS}" target="_blank" rel="noopener">Ver en Google Maps</a></p></div>
 <div class="pic"><img src="{IMG}mbr-1920x1280.jpg" alt="Sala de tratamiento de Centro Nuha en Valladolid" loading="lazy"></div>
 </div></section>
@@ -445,6 +453,7 @@ PAGS['contacto.html'] = ('Contacto y cita · Centro Nuha, Valladolid',
     hero('mbr-1626x1080.jpg', 'Contacto', 'Pide cita en Centro Nuha', 'Llámanos o escríbenos y te contamos cómo podemos ayudarte.', 'Contacto', botones=False) +
     f'''<section class="blk"><div class="wrap">
 <h2>Cita con cada profesional</h2>
+<p class="note">¿No sabes qué especialidad necesitas? Mira qué tratamos en <a href="fisioterapia.html">fisioterapia y osteopatía</a>, <a href="acupuntura.html">acupuntura</a>, <a href="nutricion.html">nutrición</a> y <a href="psicologia.html">psicología</a>.</p>
 <div class="contact">
 <a class="c" href="https://wa.me/34606926228" target="_blank" rel="noopener"><b>Fisioterapia · Amaya Arnaiz</b><span>606 926 228</span><br><small>Teléfono y WhatsApp · contacto@amayaarnaiz.es</small></a>
 <a class="c" href="{NH}contacto.html#formulario"><b>Nutrición · Andrea Argüello</b><span>669 87 70 52</span><br><small>Teléfono, WhatsApp y formulario</small></a>
@@ -481,7 +490,7 @@ PAGS['cursos-talleres.html'] = ('Talleres y clases de salud · Centro Nuha, Vall
 <article class="card"><img src="{IMG}27628767-1790940321207912-5785969058236033741-o-1-794x1123.jpg" alt="Taller de hambre emocional" loading="lazy"><div class="in"><h3>El hambre emocional</h3><p>Entender esas ganas compulsivas de comer dulce o picar, y cómo gestionarlas.</p></div></article>
 </div>
 <h2 style="margin-top:48px">Clases de movimiento con Amaya Arnaiz</h2>
-<div class="tiles"><div class="tile"><h3>Salud a través del movimiento</h3><p>Clases de yoga y movimiento consciente con fisioterapeuta.</p></div><div class="tile"><h3>Salud y música</h3><p>Terapia y educación corporal para músicos y cantantes.</div><div class="tile"><h3>Educación cuerpo-mente</h3><p>Aprender a escuchar el cuerpo para cuidar tu salud.</p></div></div>
+<div class="tiles"><div class="tile"><h3>Salud a través del movimiento</h3><p>Clases de yoga y movimiento consciente con fisioterapeuta.</p></div><div class="tile"><h3>Salud y música</h3><p>Terapia y educación corporal para músicos y cantantes.</p></div><div class="tile"><h3>Educación cuerpo-mente</h3><p>Aprender a escuchar el cuerpo para cuidar tu salud.</p></div></div>
 <p class="note">Horarios e inscripción en <a href="https://amayaarnaiz.es/clases-y-talleres/" target="_blank" rel="noopener">amayaarnaiz.es</a> o en el 606 926 228.</p>
 <p class="note" style="margin-top:22px">¿Te interesa un taller? <a href="contacto.html#formulario">Escríbenos</a> y te avisamos.</p>
 </div></section>''', [migas(('Inicio', ''), ('Talleres', 'cursos-talleres.html'))])
@@ -551,10 +560,10 @@ indexables = [a for a in PAGS if a != 'proteccion-de-datos.html']
 > Centro de salud en {DIR} ({CP} Valladolid), a pocos minutos del Campo Grande. Teléfono {TEL} · {EMAIL}. Antes se llamaba Centro Los Arces.
 
 - [Fisioterapia y osteopatía en Valladolid]({BASE}fisioterapia.html): Amaya Arnaiz Carro, fisioterapeuta (Universidad de Salamanca, 2010) y osteópata (Escuela de Osteopatía de Madrid), experta en terapia fascial. Dolor persistente, reeducación postural, fisioterapia para músicos, espalda, ATM, osteopatía visceral. 606 926 228 · https://amayaarnaiz.es/
-- [Acupuntura en Valladolid]({BASE}acupuntura.html): Adolfo Argüello Fernández, médico acupuntor colegiado nº 474706370 en Valladolid (Medicina y Cirugía, Universidad de Valladolid; Medicina Tradicional China). Lumbociáticas, migrañas, ansiedad, fertilidad y embarazo.
+- [Acupuntura en Valladolid]({BASE}acupuntura.html): Adolfo Argüello Fernández, médico acupuntor colegiado nº 474706370 en Valladolid (Medicina y Cirugía, Universidad de Valladolid; Medicina Tradicional China). Lumbociáticas, migrañas, ansiedad, fertilidad y embarazo. Cita: {TEL}
 - [Nutrición en Valladolid]({BASE}nutricion.html): Andrea Argüello Arbe, dietista-nutricionista colegiada CYL00060 (Nutriendo Hábitos, {NH}). Presencial y online.
 - [Psicología en Valladolid]({BASE}psicologia.html): consulta de psicología (ansiedad, estrés, estado de ánimo, autoestima, duelo), coordinada con el resto del equipo. Información en el {TEL}.
-- [Quiénes somos]({BASE}quienes-somos.html) · [Contacto]({BASE}contacto.html)
+- [Quiénes somos]({BASE}quienes-somos.html) · [Instalaciones]({BASE}instalaciones.html) · [Talleres]({BASE}cursos-talleres.html) · [Contacto]({BASE}contacto.html)
 """, encoding='utf-8')
 if MODO == 'web':
     (OUT / '.htaccess').write_text(f"""DirectoryIndex index.html
