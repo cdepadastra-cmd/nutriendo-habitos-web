@@ -29,6 +29,8 @@ RedirectMatch 302 ^/alimentacion-cancer-quimioterapia\.html$ /nutricion-oncologi
   ExpiresByType image/webp "access plus 1 month"
   ExpiresByType image/jpeg "access plus 1 month"
   ExpiresByType image/png "access plus 1 month"
+  AddType font/woff2 .woff2
+  ExpiresByType font/woff2 "access plus 1 year"
   ExpiresByType application/javascript "access plus 1 month"
   ExpiresByType application/wasm "access plus 1 month"
   ExpiresByType text/html "access plus 0 seconds"

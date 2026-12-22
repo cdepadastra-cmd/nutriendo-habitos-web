@@ -22,17 +22,17 @@ HOY = datetime.date.today().isoformat()
 # slug de data-page -> (archivo, título, descripción, prioridad sitemap)
 PAGINAS = {
     'inicio': ('index.html',
-        'Nutricionista en Valladolid · Consulta de nutrición | Nutriendo Hábitos',
-        'Nutrición en Valladolid con Andrea Argüello, dietista-nutricionista desde 2013: nutrición deportiva, nutrición oncológica, pérdida de peso y digestiva. Presencial y online. Reserva tu cita.', '1.0'),
+        'Nutricionista en Valladolid: Andrea Argüello | Nutriendo Hábitos',
+        'Nutricionista en Valladolid, junto al Campo Grande, y online. Andrea Argüello, colegiada CYL00060: nutrición deportiva, oncológica, digestiva y pérdida de peso. Pide cita.', '1.0'),
     'dietista-nutricionista-en-valladolid': ('dietista-nutricionista-en-valladolid.html',
-        'Dietista-nutricionista en Valladolid · Dieta personalizada | Nutriendo Hábitos',
+        'Dietista en Valladolid: dieta personalizada y cómo es la consulta | Nutriendo Hábitos',
         'Dietista-nutricionista en Valladolid con Andrea Argüello: dieta personalizada para pérdida y ganancia de peso, nutrición deportiva, digestiva, oncológica, vegetariana e infantil. Bioimpedancia y seguimiento.', '0.9'),
     'nutricion-deportiva-valladolid': ('nutricion-deportiva-valladolid.html',
-        'Nutricionista deportivo en Valladolid · Nutrición deportiva | Nutriendo Hábitos',
-        'Nutricionista deportivo en Valladolid y online: escalada, running, trail, ciclismo y fuerza. Alimentación antes, durante y después del entrenamiento y composición corporal.', '0.9'),
+        'Nutrición deportiva en Valladolid · Nutricionista deportivo | Nutriendo Hábitos',
+        'Nutrición deportiva en Valladolid y online: plan para escalada, running, trail, ciclismo y fuerza, con composición corporal y seguimiento. Nutricionista del Equipo Sputnik.', '0.9'),
     'nutricion-oncologica-valladolid': ('nutricion-oncologica-valladolid.html',
-        'Nutrición oncológica · Nutricionista oncológico en Valladolid y online',
-        'Nutricionista oncológico en Valladolid y online, con Máster en Nutrición Oncológica: nutrición para pacientes oncológicos antes, durante y después del tratamiento.', '0.9'),
+        'Nutrición oncológica en Valladolid · Nutricionista oncológico | Nutriendo Hábitos',
+        'Nutrición oncológica en Valladolid y online con una nutricionista con Máster en Nutrición Oncológica. Antes, durante y después del tratamiento, junto a tu equipo médico.', '0.9'),
     'perdida-de-peso-valladolid': ('perdida-de-peso-valladolid.html',
         'Nutricionista para perder peso en Valladolid | Nutriendo Hábitos',
         'Nutricionista para adelgazar en Valladolid y online: pérdida de peso sin dietas milagro, ganancia de peso saludable y seguimiento con bioimpedancia. Andrea Argüello.', '0.9'),
@@ -84,7 +84,7 @@ PAGINAS = {
         'Nutricionista online · Consulta de nutrición por videollamada | Nutriendo Hábitos',
         'Consulta de nutrición online con Andrea Argüello: dietas personalizadas y seguimiento por videollamada desde cualquier punto de España.', '0.8'),
     'nuestros-servicios': ('nuestros-servicios.html',
-        'Servicios de nutrición y dietética en Valladolid | Nutriendo Hábitos',
+        'Todos los servicios de la consulta | Nutriendo Hábitos',
         'Todos los servicios de la consulta: sobrepeso, ganancia de peso, TCA, educación nutricional, nutrición deportiva, alimentación infantil (BLW), patología digestiva y diabetes.', '0.7'),
     'reserva-seguimiento': ('reserva-seguimiento.html',
         'Citas de seguimiento | Nutriendo Hábitos',
@@ -105,7 +105,7 @@ PAGINAS = {
         'Tips nutricionales | Nutriendo Hábitos',
         'Infografías y consejos rápidos de nutrición para el día a día.', '0.5'),
     'contacto': ('contacto.html',
-        'Contacto · Nutricionista en Valladolid | Nutriendo Hábitos',
+        'Contacto y cómo llegar a la consulta | Nutriendo Hábitos',
         'Contacta con Andrea Argüello, nutricionista en Valladolid: Calle Gregorio Fernández 4, teléfono 669 87 70 52, WhatsApp y formulario.', '0.7'),
     'proteccion-de-datos': ('proteccion-de-datos.html',
         'Protección de datos | Nutriendo Hábitos',
@@ -131,6 +131,9 @@ for m in re.finditer(r'<div data-page="([^"]+)"', SRC):
 NAV = [('inicio', 'Inicio'), ('dietista-nutricionista-en-valladolid', 'Servicios'), ('nutricionista-online', 'Online'),
        ('asesoria-externa', 'Asesoría externa'), ('publicaciones', 'Colaboraciones'), ('cursos-talleres', 'Cursos/Talleres'),
        ('blog-nutricion', 'Blog'), ('herramientas', 'Herramientas'), ('contacto', 'Contacto')]
+SUBMENU = [('nutricion-deportiva-valladolid', 'Nutrición deportiva'), ('nutricion-oncologica-valladolid', 'Nutrición oncológica'),
+           ('perdida-de-peso-valladolid', 'Pérdida y ganancia de peso'), ('patologias-digestivas-valladolid', 'Patologías digestivas'),
+           ('alimentacion-vegetariana-vegana-valladolid', 'Vegetariana y vegana'), ('nutricion-infantil-valladolid', 'Nutrición infantil')]
 NAVMAP = {'calculadora-calorias': 'herramientas', 'calculadora-proteinas': 'herramientas', 'creatina': 'herramientas', 'frutas-verduras-temporada': 'herramientas', 'lector-de-etiquetas': 'herramientas', 'test-hambre-emocional': 'herramientas', 'calculadora-agua': 'herramientas', 'conversor-crudo-cocido': 'herramientas', 'alimentos-ricos-en-proteinas-vitaminas': 'blog-nutricion', 'calorias-alimentos': 'herramientas', 'recetas-con-lo-que-tengo': 'herramientas', 'dieta-fodmap': 'blog-nutricion', 'dieta-sibo': 'blog-nutricion', 'perdida-de-peso-valladolid': 'dietista-nutricionista-en-valladolid', 'patologias-digestivas-valladolid': 'dietista-nutricionista-en-valladolid',
           'alimentacion-vegetariana-vegana-valladolid': 'dietista-nutricionista-en-valladolid', 'nutricion-infantil-valladolid': 'dietista-nutricionista-en-valladolid', 'nutricion-oncologica-valladolid': 'dietista-nutricionista-en-valladolid', 'nuestros-servicios': 'dietista-nutricionista-en-valladolid',
           'nutricion-deportiva-valladolid': 'dietista-nutricionista-en-valladolid', 'tips': 'blog-nutricion'}
@@ -192,9 +195,10 @@ def hero_estatico(seg: str) -> str:
                          f'<a class="btn btn-wa" href="{WA}" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" data-ic="wa"></svg> Escribir por WhatsApp</a>')
             else:
                 ctas += f'<a class="btn btn-outline-light" href="{WA}" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" data-ic="wa"></svg> WhatsApp</a>'
-        return (m.group(0) + f'<img src="img/{attrs["hero"]}.webp" alt="" fetchpriority="high"><div class="page-hero-shade"></div><div class="wrap">'
+        return (m.group(0) + f'<div class="wrap"><div>'
                 f'<nav class="crumbs" aria-label="Ruta"><a href="#inicio">Inicio</a><span>/</span><span class="cur">{attrs["crumb"]}</span></nav>'
-                f'<p class="ey">{attrs["ey"]}</p><h1>{attrs["h1"]}</h1><p class="lead">{attrs["lead"]}</p><div class="ctas">{ctas}</div></div>')
+                f'<p class="ey">{attrs["ey"]}</p><h1>{attrs["h1"]}</h1><p class="lead">{attrs["lead"]}</p><div class="ctas">{ctas}</div></div>'
+                f'<div class="foto"><div class="piedra"><img src="img/{attrs["hero"]}.webp" alt="" fetchpriority="high"></div></div></div>')
     return re.sub(r'<section class="page-hero"[^>]*>(?=</section>)', sub, seg)
 
 def lazy(html_txt: str) -> str:
@@ -245,6 +249,8 @@ SERVICIOS = {
     'nutricionista-online': 'Consulta de nutrición online',
 }
 
+NEGOCIO['makesOffer'] = [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': n, 'url': BASE + FILES[s]}} for s, n in SERVICIOS.items()]
+
 GUIAS = {'creatina': '2026-11-25', 'dieta-fodmap': '2026-11-02', 'dieta-sibo': '2026-11-08', 'alimentos-ricos-en-proteinas-vitaminas': '2026-11-24'}
 
 def jsonld(slug: str, url: str, titulo: str, desc: str, seg: str) -> str:
@@ -281,7 +287,10 @@ def nav_html(slug: str) -> str:
     for key, txt in NAV:
         href = './' if key == 'inicio' else FILES[key]
         cur = ' aria-current="page"' if key == activo else ''
-        out.append(f'<a href="{href}" data-nav="{key}"{cur}>{txt}</a>')
+        a = f'<a href="{href}" data-nav="{key}"{cur}>{txt}</a>'
+        if key == 'dietista-nutricionista-en-valladolid':
+            a = '<div class="nav-sub">' + a + '<div>' + ''.join(f'<a href="{FILES[k]}">{t}</a>' for k, t in SUBMENU) + '</div></div>'
+        out.append(a)
     return ''.join(out)
 
 if OUT.exists():
@@ -291,6 +300,8 @@ OUT.mkdir(parents=True)
 for slug, (archivo, titulo, desc, _prio) in PAGINAS.items():
     url = BASE if archivo == 'index.html' else BASE + archivo
     seg = hero_estatico(segmentos[slug])
+    if NAVMAP.get(slug) == 'herramientas':   # en las herramientas, cabecera baja: lo primero es la herramienta
+        seg = seg.replace('class="page-hero"', 'class="page-hero compacta"', 1)
     robots = 'noindex, nofollow' if (MODO == 'prueba' or slug == 'reserva-seguimiento') else ('noindex, follow' if slug == 'proteccion-de-datos' else 'index, follow, max-image-preview:large')
     head = f'''<!doctype html>
 <html lang="es">
@@ -312,8 +323,8 @@ for slug, (archivo, titulo, desc, _prio) in PAGINAS.items():
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#56704F">
-<link rel="preload" as="image" href="img/{'hero' if slug == 'inicio' else re.search(r'data-hero="([^"]+)"', seg).group(1) if 'data-hero=' in seg else 'logo'}.webp">
+<meta name="theme-color" content="#3E5F39">
+<link rel="preload" as="image" href="img/{'hero-bol' if slug == 'inicio' else re.search(r'data-hero="([^"]+)"', seg).group(1) if 'data-hero=' in seg else 'logo'}.webp">
 {jsonld(slug, url, titulo, desc, seg)}
 <style>:root{{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}}body{{margin:0}}img{{max-width:100%}}[hidden]{{display:none!important}}</style>
 '''
@@ -325,9 +336,6 @@ for slug, (archivo, titulo, desc, _prio) in PAGINAS.items():
     cuerpo = cuerpo.replace('<script>\n(function(){', '<script>window.__MPA=' + json.dumps(mpa, ensure_ascii=False) + ';</script>\n<script>\n(function(){', 1)
     cuerpo = reescribir_enlaces(cuerpo, slug)
     cuerpo = lazy(cuerpo)
-    if slug == 'inicio':
-        cuerpo = cuerpo.replace('<img src="img/hero.webp" alt="Bowl saludable con verduras y legumbres" loading="lazy" decoding="async">',
-                                '<img src="img/hero.webp" alt="Bowl saludable con verduras y legumbres, consulta de nutricionista en Valladolid" fetchpriority="high">')
     (OUT / archivo).write_text(head + extra + '\n</head>\n<body>\n' + cuerpo.strip() + '\n</body>\n</html>\n', encoding='utf-8')
 
 # ---------------------------------------------------------------- borradores (ocultos)
@@ -389,6 +397,7 @@ if MODO == 'definitiva' and (AQUI / 'borradores.html').exists():
 
 # ---------------------------------------------------------------- resto de archivos
 shutil.copytree(SITE / 'img', OUT / 'img')
+shutil.copytree(SITE / 'fonts', OUT / 'fonts')
 shutil.copy(SITE / 'enviar.php', OUT / 'enviar.php')
 shutil.copytree(SITE / 'reservas', OUT / 'reservas', ignore=shutil.ignore_patterns('*.json.php', '.limite_*', '.cerrojo'))
 shutil.copytree(SITE / 'admin', OUT / 'admin')
@@ -465,6 +474,8 @@ RedirectMatch 302 ^{RAIZ}alimentacion-cancer-quimioterapia\\.html$ {RAIZ}nutrici
   ExpiresByType image/webp "access plus 1 month"
   ExpiresByType image/jpeg "access plus 1 month"
   ExpiresByType image/png "access plus 1 month"
+  AddType font/woff2 .woff2
+  ExpiresByType font/woff2 "access plus 1 year"
   ExpiresByType application/javascript "access plus 1 month"
   ExpiresByType application/wasm "access plus 1 month"
   ExpiresByType text/html "access plus 0 seconds"

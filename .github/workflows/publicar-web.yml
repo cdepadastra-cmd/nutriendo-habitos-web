@@ -3,10 +3,18 @@
 # GitHub → Actions → «Publicar web» → Run workflow.
 # Los datos de acceso NO están en el código: son «secrets» del repositorio que pone Andrea:
 #   FTP_SERVIDOR, FTP_USUARIO, FTP_CONTRASENA  y, opcional, FTP_CARPETA_WEB (por defecto ./ = carpeta de la cuenta FTP)
+# Para VOLVER A LA WEB ANTERIOR al rediseño de diciembre de 2026: Run workflow → version: anterior (rama web-anterior).
+# Para poner otra vez la nueva: Run workflow → version: nueva. Ojo: cualquier cambio posterior en _fuente/ publica la nueva.
 # Nunca se sube ni se borra reservas/datos (citas, pacientes, contraseña del panel).
 name: Publicar web
 on:
   workflow_dispatch:
+    inputs:
+      version:
+        description: Qué diseño publicar
+        type: choice
+        options: [nueva, anterior]
+        default: nueva
   push:
     branches: [main]
     paths: ['_fuente/**']
@@ -22,6 +30,8 @@ jobs:
         run: echo "::notice::Faltan los secrets FTP_SERVIDOR, FTP_USUARIO y FTP_CONTRASENA. No se publica nada."
       - uses: actions/checkout@v4
         if: env.HAY_FTP == 'true'
+        with:
+          ref: ${{ inputs.version == 'anterior' && 'web-anterior' || github.sha }}
       - name: Construir la web definitiva
         if: env.HAY_FTP == 'true'
         run: cd _fuente && python3 build.py definitiva
